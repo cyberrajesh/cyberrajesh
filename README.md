@@ -1,4 +1,4 @@
-V<div align="center">
+<div align="center">
 
 <img src="profile/cards/header.svg" width="100%" alt="Rajesh S — Cloud and DevOps fresher"/>
 
