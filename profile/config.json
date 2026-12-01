@@ -1,0 +1,365 @@
+{
+  "username": "cyberrajesh",
+  "name": "Rajesh S",
+  "roles": [
+    "Cloud and DevOps fresher",
+    "AWS | Docker | CI/CD",
+    "3+ years IT support experience",
+    "Building real-world cloud projects"
+  ],
+  "location": "Tamil Nadu, India",
+  "college": "Diploma in ECE, Government Polytechnic College, 2020",
+  "learning": "Learning Linux, Docker and automation in more depth",
+  "status": "open to work",
+  "orbit_icons": [
+    "amazonwebservices",
+    "amazonec2",
+    "amazons3",
+    "docker",
+    "jenkins",
+    "git",
+    "github",
+    "linux"
+  ],
+  "tech_rings": [
+    {
+      "title": "cloud and ci/cd",
+      "color": "#FF8A3D",
+      "items": [
+        [
+          "AWS",
+          "amazonwebservices"
+        ],
+        [
+          "EC2",
+          "amazonec2"
+        ],
+        [
+          "S3",
+          "amazons3"
+        ],
+        [
+          "ECR",
+          "amazonecr"
+        ],
+        [
+          "Jenkins",
+          "jenkins"
+        ],
+        [
+          "Docker",
+          "docker"
+        ],
+        [
+          "Git",
+          "git"
+        ],
+        [
+          "GitHub",
+          "github"
+        ],
+        [
+          "Actions",
+          "githubactions"
+        ],
+        [
+          "Terraform",
+          "terraform"
+        ],
+        [
+          "Ansible",
+          "ansible"
+        ],
+        [
+          "Kubernetes",
+          "kubernetes"
+        ]
+      ]
+    },
+    {
+      "title": "systems and scripting",
+      "color": "#8FD694",
+      "items": [
+        [
+          "Linux",
+          "linux"
+        ],
+        [
+          "Kali",
+          "kalilinux"
+        ],
+        [
+          "Windows",
+          "windows"
+        ],
+        [
+          "PowerShell",
+          "powershell"
+        ],
+        [
+          "Python",
+          "python"
+        ],
+        [
+          "Bash",
+          "gnubash"
+        ],
+        [
+          "Nginx",
+          "nginx"
+        ],
+        [
+          "Apache",
+          "apache"
+        ],
+        [
+          "CloudWatch",
+          "amazoncloudwatch"
+        ],
+        [
+          "Lambda",
+          "awslambda"
+        ],
+        [
+          "RDS",
+          "amazonrds"
+        ],
+        [
+          "VPC",
+          "amazonvpc"
+        ]
+      ]
+    },
+    {
+      "title": "networking and support",
+      "color": "#FFD45C",
+      "items": [
+        [
+          "TCP/IP",
+          null
+        ],
+        [
+          "DNS",
+          null
+        ],
+        [
+          "DHCP",
+          null
+        ],
+        [
+          "Subnets",
+          null
+        ],
+        [
+          "Active Directory",
+          "microsoft"
+        ],
+        [
+          "Git CLI",
+          "git"
+        ],
+        [
+          "IAM",
+          "amazoniam"
+        ],
+        [
+          "Route 53",
+          "amazonroute53"
+        ],
+        [
+          "S3 Policies",
+          "amazons3"
+        ],
+        [
+          "EC2 Connect",
+          "amazonec2"
+        ],
+        [
+          "HTML",
+          "html5"
+        ],
+        [
+          "CSS",
+          "css3"
+        ]
+      ]
+    }
+  ],
+  "chat": [
+    [
+      "What is your background?",
+      "I have 3+ years of IT support and infrastructure experience."
+    ],
+    [
+      "What are you moving into?",
+      "Cloud and DevOps, after completing an AWS DevOps course."
+    ],
+    [
+      "What have you built?",
+      "A Jenkins pipeline that builds a Python Docker image and deploys it to EC2 through ECR."
+    ],
+    [
+      "What are you learning now?",
+      "Linux, Docker and automation in more depth; next I plan an AWS account migration."
+    ]
+  ],
+  "learning_cards": [
+    {
+      "title": "AWS DevOps",
+      "line": "Course completed",
+      "color": "#FF8A3D",
+      "logo": "amazonwebservices"
+    },
+    {
+      "title": "Google IT Support",
+      "line": "Professional Certificate, completed",
+      "color": "#FF9EB1",
+      "logo": "google"
+    },
+    {
+      "title": "AWS migration",
+      "line": "Next project: migrate resources to a new AWS account",
+      "color": "#8FD694",
+      "logo": "amazonec2"
+    },
+    {
+      "title": "Linux practice",
+      "line": "Learning Linux, Docker and automation",
+      "color": "#FFD45C",
+      "logo": "linux"
+    }
+  ],
+  "projects": [
+    {
+      "name": "end-to-end-aws-cicd-deployment",
+      "desc": "Jenkins builds a Python app into Docker, pushes to ECR and deploys it to EC2.",
+      "lang": "Python",
+      "langcolor": "#FFD45C",
+      "color": "#FF8A3D",
+      "visibility": "Public",
+      "tech": [
+        "jenkins",
+        "docker",
+        "amazonec2",
+        "git"
+      ],
+      "url": "https://github.com/cyberrajesh/end-to-end-aws-cicd-deployment"
+    },
+    {
+      "name": "aws-s3-static-website-hosting",
+      "desc": "Static website hosted on Amazon S3 with a bucket policy for public access.",
+      "lang": "HTML",
+      "langcolor": "#FF9EB1",
+      "color": "#8FD694",
+      "visibility": "Public",
+      "tech": [
+        "amazons3",
+        "html5",
+        "css3",
+        "javascript"
+      ],
+      "url": "https://github.com/cyberrajesh/aws-s3-static-website-hosting"
+    },
+    {
+      "name": "aws-account-migration",
+      "desc": "Planned project: document and migrate AWS resources into a new account.",
+      "lang": "Planned",
+      "langcolor": "#FFD45C",
+      "color": "#FFD45C",
+      "visibility": "Planned",
+      "tech": [
+        "amazonwebservices",
+        "amazonec2",
+        "amazons3",
+        "git"
+      ],
+      "url": "https://github.com/cyberrajesh"
+    },
+    {
+      "name": "terraform-infrastructure-automation",
+      "desc": "Planned project: learn Terraform and define reusable AWS infrastructure as code.",
+      "lang": "Planned",
+      "langcolor": "#8FD694",
+      "color": "#FF9EB1",
+      "visibility": "Planned",
+      "tech": [
+        "terraform",
+        "amazonwebservices",
+        "git",
+        "github"
+      ],
+      "url": "https://github.com/cyberrajesh"
+    }
+  ],
+  "coding_platforms": [
+    {
+      "name": "LeetCode",
+      "logo": "leetcode",
+      "count": null,
+      "url": "https://leetcode.com/"
+    },
+    {
+      "name": "CodeChef",
+      "logo": "codechef",
+      "count": null,
+      "url": "https://www.codechef.com/"
+    },
+    {
+      "name": "GeeksforGeeks",
+      "logo": "geeksforgeeks",
+      "count": null,
+      "url": "https://www.geeksforgeeks.org/"
+    },
+    {
+      "name": "HackerRank",
+      "logo": "hackerrank",
+      "count": null,
+      "url": "https://www.hackerrank.com/"
+    }
+  ],
+  "links": [
+    {
+      "label": "Email",
+      "logo": "gmail",
+      "url": "mailto:rajeshdece2001@gmail.com",
+      "color": "#FF9EB1"
+    },
+    {
+      "label": "GitHub",
+      "logo": "github",
+      "url": "https://github.com/cyberrajesh",
+      "color": "#F3EEE6"
+    },
+    {
+      "label": "LinkedIn",
+      "logo": "linkedin",
+      "url": "https://www.linkedin.com/",
+      "color": "#8FD694"
+    },
+    {
+      "label": "LeetCode",
+      "logo": "leetcode",
+      "url": "https://leetcode.com/",
+      "color": "#FFD45C"
+    },
+    {
+      "label": "CodeChef",
+      "logo": "codechef",
+      "url": "https://www.codechef.com/",
+      "color": "#FF8A3D"
+    },
+    {
+      "label": "GeeksforGeeks",
+      "logo": "geeksforgeeks",
+      "url": "https://www.geeksforgeeks.org/",
+      "color": "#8FD694"
+    },
+    {
+      "label": "HackerRank",
+      "logo": "hackerrank",
+      "url": "https://www.hackerrank.com/",
+      "color": "#FF9EB1"
+    }
+  ],
+  "footer": "Thanks for stopping by — let's build something that scales."
+}
