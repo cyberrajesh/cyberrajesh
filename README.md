@@ -40,6 +40,18 @@
 
 </div>
 
+## 🛡️ Hack The Box Journey
+
+<p align="center">
+  <a href="https://profile.hackthebox.com/profile/01a00924-b70b-7272-9563-1d1b2fb0a70b">
+    <img src="https://img.shields.io/badge/Hack%20The%20Box-View%20My%20Profile-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="Hack The Box Profile"/>
+  </a>
+</p>
+
+<p align="center">
+  Exploring Cybersecurity | Hands-on Labs | Ethical Hacking | Continuous Learning
+</p>
+
 <!--
 Setup:
 1. Keep this repository named cyberrajesh so it is your GitHub profile README.
