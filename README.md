@@ -1,39 +1,51 @@
-# Hi, I'm Rajesh S
+V<div align="center">
 
-**Cloud and DevOps fresher | AWS | Docker | CI/CD**
+<img src="profile/cards/header.svg" width="100%" alt="Rajesh S — Cloud and DevOps fresher"/>
 
-I have 3+ years of IT support and infrastructure experience, and I am moving into cloud and DevOps after completing an AWS DevOps course. I learn by building and deploying real projects.
+<img src="https://komarev.com/ghpvc/?username=cyberrajesh&amp;label=Profile+views&amp;color=ff8a3d&amp;style=flat" alt="Profile views"/>
 
-## What I'm working on
+<img src="profile/cards/about.svg" width="100%" alt="About Rajesh as a chat"/>
 
-- Building and documenting AWS and DevOps projects
-- Learning Linux, Docker and automation in more depth
-- Planning my next project: migrating resources to a new AWS account
+<img src="profile/cards/techstack.svg" width="100%" alt="Cloud, CI/CD, systems and networking tools"/>
 
-## Projects
+<img src="profile/cards/stats.svg" width="49%" alt="GitHub statistics"/>
+<img src="profile/cards/languages.svg" width="49%" alt="Most used languages by bytes"/>
 
-| Project | What it does | Tools |
-| --- | --- | --- |
-| [End-to-End AWS CI/CD Deployment](https://github.com/cyberrajesh/end-to-end-aws-cicd-deployment) | Pipeline that builds a Python app into a Docker image, pushes it to Amazon ECR and deploys it to EC2 | Jenkins, Docker, Amazon ECR, Amazon EC2, Git |
-| [AWS S3 Static Website Hosting](https://github.com/cyberrajesh/aws-s3-static-website-hosting) | Static website hosted on Amazon S3 with a bucket policy for public access | Amazon S3, HTML, CSS, JavaScript |
+<img src="profile/cards/streak.svg" width="100%" alt="Contribution streak"/>
 
-## Skills
+<img src="profile/cards/tetris.svg" width="100%" alt="Contribution calendar Tetris animation"/>
 
-| Area | Tools |
-| --- | --- |
-| Cloud | AWS (EC2, S3, ECR) |
-| CI/CD and containers | Jenkins, Docker, Git, GitHub |
-| Operating systems | Linux basics, Windows |
-| Networking | TCP/IP, DNS, DHCP, Subnetting |
-| Support background | Active Directory, PowerShell, remote support tools |
+<img src="profile/cards/activity.svg" width="100%" alt="Contribution activity for the last 60 days"/>
 
-## Certifications
+<img src="profile/cards/trophies.svg" width="100%" alt="GitHub trophy cabinet"/>
 
-- AWS DevOps Course
-- Google IT Support Professional Certificate
+<img src="profile/cards/achievements.svg" width="100%" alt="GitHub achievements"/>
 
-## Contact
+<img src="profile/cards/coding.svg" width="100%" alt="Competitive programming platforms; counts not supplied yet"/>
 
-- Email: rajeshdece2001@gmail.com
-- Location: Tamil Nadu, India
-- Open to: Cloud Support, Junior DevOps and Cloud Engineer Intern roles
+<a href="https://github.com/cyberrajesh/end-to-end-aws-cicd-deployment"><img src="profile/cards/project_1.svg" width="49%" alt="End-to-End AWS CI/CD Deployment"/></a>
+<a href="https://github.com/cyberrajesh/aws-s3-static-website-hosting"><img src="profile/cards/project_2.svg" width="49%" alt="AWS S3 Static Website Hosting"/></a>
+<a href="https://github.com/cyberrajesh"><img src="profile/cards/project_3.svg" width="49%" alt="Planned AWS account migration project"/></a>
+<a href="https://github.com/cyberrajesh"><img src="profile/cards/project_4.svg" width="49%" alt="Planned Terraform infrastructure automation project"/></a>
+
+<a href="mailto:rajeshdece2001@gmail.com"><img src="profile/cards/link_1.svg" width="13.4%" alt="Email"/></a>
+<a href="https://github.com/cyberrajesh"><img src="profile/cards/link_2.svg" width="13.4%" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/"><img src="profile/cards/link_3.svg" width="13.4%" alt="LinkedIn — replace with personal profile URL"/></a>
+<a href="https://leetcode.com/"><img src="profile/cards/link_4.svg" width="13.4%" alt="LeetCode — replace with personal profile URL"/></a>
+<a href="https://www.codechef.com/"><img src="profile/cards/link_5.svg" width="13.4%" alt="CodeChef — replace with personal profile URL"/></a>
+<a href="https://www.geeksforgeeks.org/"><img src="profile/cards/link_6.svg" width="13.4%" alt="GeeksforGeeks — replace with personal profile URL"/></a>
+<a href="https://www.hackerrank.com/"><img src="profile/cards/link_7.svg" width="13.4%" alt="HackerRank — replace with personal profile URL"/></a>
+
+<img src="profile/cards/footer.svg" width="100%" alt="Thanks for stopping by"/>
+
+</div>
+
+<!--
+Setup:
+1. Keep this repository named cyberrajesh so it is your GitHub profile README.
+2. Edit profile/config.json to add your personal LinkedIn and coding-platform profile URLs and solved counts.
+3. Commit the files. GitHub Actions renders and commits profile/cards automatically.
+4. For a static final-frame preview, run: STATIC=1 python profile/render.py
+
+If Actions cannot push, check Settings > Actions > General > Workflow permissions and allow read and write permissions.
+-->
